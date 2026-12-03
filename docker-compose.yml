@@ -1,0 +1,12 @@
+services:
+  xau-scalelab:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./media:/app/media
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
